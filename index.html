@@ -1,10 +1,11 @@
 <!doctype html>
 <!-- Personal website of Tanaz Mohayai. Everything needed to display this page is here.
-     To make changes, search for INTRODUCTION, BACKGROUND, RESEARCH, PUBLICATIONS, TEACHING or CONTACT below.
+     Keep talks.html in the same folder. Search for INTRODUCTION, BACKGROUND, RESEARCH, PUBLICATIONS, TEACHING or CONTACT below.
      The fonts and portrait are embedded in the head of this file. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- GitHub Pages pair re4f7fbc3 -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tanaz Mohayai | Experimental Particle Physics</title>
 <meta name="description" content="Tanaz Mohayai, Assistant Professor of Physics at Indiana University Bloomington. Neutrino interactions, argon detectors and searches for physics beyond the Standard Model.">
@@ -17,7 +18,47 @@
 <link rel="canonical" href="https://tmohayai.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='11' fill='%238d1734'/%3E%3Ctext x='5' y='43' letter-spacing='-3' fill='white' font-size='36' font-family='Georgia,serif'%3ETM%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Tanaz Mohayai","alternateName":"Tanaz A. Mohayai","url":"https://tmohayai.github.io/","jobTitle":"Assistant Professor of Physics","email":"mailto:tmohayai@iu.edu","worksFor":{"@type":"CollegeOrUniversity","name":"Indiana University Bloomington"},"sameAs":["https://physics.indiana.edu/about/directory/all-faculty-scientists/mohayai-tanaz.html","https://inspirehep.net/authors/1224673","https://orcid.org/0000-0003-0578-752X","https://github.com/tmohayai"]}
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://tmohayai.github.io/#profile",
+  "url": "https://tmohayai.github.io/",
+  "name": "Tanaz Mohayai | Experimental Particle Physics",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Tanaz Mohayai",
+    "alternateName": [
+      "Tanaz A. Mohayai",
+      "Tanaz Angelina Mohayai",
+      "T. A. Mohayai",
+      "T. Mohayai"
+    ],
+    "url": "https://tmohayai.github.io/",
+    "jobTitle": "Assistant Professor of Physics",
+    "email": "mailto:tmohayai@iu.edu",
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": "Indiana University Bloomington"
+    },
+    "sameAs": [
+      "https://physics.indiana.edu/about/directory/all-faculty-scientists/mohayai-tanaz.html",
+      "https://inspirehep.net/authors/1224673",
+      "https://orcid.org/0000-0003-0578-752X",
+      "https://github.com/tmohayai",
+      "https://scholar.google.com/citations?user=_QL1Ow4AAAAJ&hl=en"
+    ],
+    "@id": "https://tmohayai.github.io/#person",
+    "givenName": "Tanaz",
+    "additionalName": "Angelina",
+    "familyName": "Mohayai",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ORCID",
+      "value": "0000-0003-0578-752X",
+      "url": "https://orcid.org/0000-0003-0578-752X"
+    }
+  }
+}
 </script>
 <style>
 :root{
@@ -112,8 +153,10 @@ ul{list-style:none}
 .copy p+p,.teaching p+p{margin-top:.9rem}
 .copy a,.research-info p a{text-decoration-color:#cc9da6}
 .copy a:hover,.research-info p a:hover{text-decoration-color:currentColor}
-.headline{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:2.3rem;flex-wrap:wrap}
-.headline>a{font-size:1rem;font-weight:700}
+.headline{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem;flex-wrap:wrap}
+.paper-profiles{display:flex;flex-wrap:wrap;gap:.55rem 1.5rem;font-size:1rem;font-weight:700}
+.author-names{color:var(--dim);font-size:1rem;margin-bottom:1.65rem;line-height:1.6}
+.author-names span{white-space:nowrap}
 .papers{border-bottom:1px solid var(--line)}
 .papers li{display:grid;grid-template-columns:5.6rem minmax(0,1fr) 11.5rem;gap:1.8rem;align-items:baseline;padding-block:1.65rem;border-top:1px solid var(--line)}
 .papers time{font-variant-numeric:tabular-nums;font-size:1rem;color:var(--red);font-weight:700}
@@ -122,7 +165,14 @@ ul{list-style:none}
 .papers h3 a:hover{color:var(--red);text-decoration:underline;text-decoration-thickness:1px}
 .papers p{font-size:.962rem;margin-top:.46rem;color:var(--dim)}
 .papers .finding{font-size:1.025rem;line-height:1.54;color:var(--text);margin-top:.64rem}
-.papers .paperlink{text-align:right;font-variant-numeric:tabular-nums;font-size:.96rem}
+.papers .paperlink{display:flex;flex-direction:column;align-items:flex-end;gap:.24rem;text-align:right;font-variant-numeric:tabular-nums;font-size:.96rem}
+.paperlink a{display:inline-block;white-space:nowrap;padding-block:.12rem}
+.paperlink a+a{font-size:.93rem}
+.papers .credits{line-height:1.5;margin-top:.7rem}
+.papers .venue{margin-top:.18rem;color:var(--ink);line-height:1.54}
+.papers .venue a{color:var(--ink);text-decoration-color:#bba6ae}
+.papers .venue a:hover{color:var(--red);text-decoration-color:currentColor}
+.venue strong{font-weight:700}
 .papers sub{line-height:0;font-family:Georgia,serif}
 .twocol{display:grid;grid-template-columns: .84fr 1.16fr;gap:9%}
 .teaching h2,.contact h2{margin-bottom:1.35rem}
@@ -233,11 +283,19 @@ ul{list-style:none}
  .papers li{display:grid;grid-template-columns:1fr auto;gap:.65rem 1rem;padding:1.2rem 0 1.45rem}
  .papers .item{grid-row:2;grid-column:1/-1}
  .papers h3{font-size:1.26rem}
- .papers time,.papers .paperlink{font-size:.91rem}
+ .papers time,.papers .paperlink,.paperlink a+a{font-size:.91rem}
+ .papers .paperlink{flex-direction:row;flex-wrap:wrap;gap:.35rem 1rem;align-items:baseline;justify-content:flex-end}
+ .papers li{grid-template-columns:3rem minmax(0,1fr)}
+ .author-names{margin-bottom:1.4rem}
+ .papers .credits,.papers .venue{font-size:.94rem}
  .courses li:first-child{padding-top:1.2rem;border-top:1px solid var(--line)}
  .contact address{border-left:0;padding:0}
  .base{display:grid;grid-template-columns:1fr auto;margin-top:2rem}
  .base small{grid-row:2;grid-column:1/-1}
+}
+@media (max-width:395px){
+ .papers .paperlink{grid-row:3;grid-column:1/-1;justify-content:flex-start;text-align:left;gap:.5rem 1.05rem}
+ .papers .paperlink a{min-height:2.25rem;display:flex;align-items:center}
 }
 @media(max-width:380px){
  .identity{gap:.4rem .8rem}
@@ -490,6 +548,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
    <a href="#about" aria-current="location">About</a>
    <a href="#research">Research</a>
    <a href="#publications">Publications</a>
+   <a href="talks.html?v=re4f7fbc3">Talks</a>
    <a href="#teaching">Teaching</a>
    <a href="#contact">Contact</a>
   </nav>
@@ -498,7 +557,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <main id="main">
  <!-- INTRODUCTION -->
  <section id="about" class="intro" aria-labelledby="name">
-  <div class="wrap hero">
+  <div class="wrap hero" id="person">
    <div class="bio">
     <p class="overline">Experimental particle physics</p>
     <h1 id="name">Tanaz Mohayai</h1>
@@ -579,14 +638,16 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
    </div>
   </div>
   <!-- BACKGROUND -->
-  <div class="wrap background">
+  <div class="wrap background" id="background">
    <h2>Background</h2>
    <div class="copy">
     <p>I joined DarkSide, an experiment searching for dark matter, through the Research Experiences for Undergraduates (REU) program. After earning my bachelor’s degree at California State University, Northridge, I stayed with the experiment for my postbaccalaureate research. I studied light collection and signal stability in a prototype detector that used both liquid and gaseous argon.</p>
     <p>I did my graduate work at Illinois Institute of Technology on the Muon Ionization Cooling Experiment (MICE) at Rutherford Appleton Laboratory in the UK. In MICE we were interested in producing more compact beams of muons, the heavier relatives of electrons, for use in a neutrino factory or a muon collider.</p>
     <p>For my <a href="https://inspirehep.net/literature/1735518">Ph.D. thesis</a>, I helped pioneer the use of <a href="#mice-method">machine learning techniques</a> in MICE to measure the density of the muon beam in phase space. We used the measured positions and momenta of individual muons to determine how closely they were grouped, without having to assume a particular shape for the beam. The increase in density as the beam passed through an absorber was one of the measurements the MICE collaboration used to <a href="#mice-paper">demonstrate muon ionization cooling</a>.</p>
-    <p>After completing my Ph.D. in 2018, I joined Fermilab as a postdoctoral researcher. In MicroBooNE, I worked on reconstructing neutrino interactions in liquid argon. In DUNE, I led a series of tests of multiwire proportional chambers in high-pressure argon gas.</p>
-    <p>I received a Fermilab New Initiatives award to pioneer the development of <a href="#detectors">gas electron multiplier (GEM) readout for ND-GAr</a>. I brought this work to Indiana University when I joined the faculty in 2023.</p>
+    <p>After completing my Ph.D. in 2018, I joined Fermilab as a postdoctoral researcher. In DUNE, I first worked on samples of simulated neutrino interactions in the high-pressure gaseous argon near detector. These samples informed the <a href="https://arxiv.org/abs/2002.03005">neutrino oscillation studies</a> in DUNE’s Technical Design Reports.</p>
+    <p>I then led tests of multiwire proportional chambers at Fermilab. We measured how the amplification of the charge left by passing particles changed with gas pressure. I received a Fermilab New Initiatives award to pioneer the development of <a href="#detectors">gas electron multiplier (GEM) readout for ND-GAr</a>.</p>
+    <p>In MicroBooNE, I worked on reconstructing neutrino interactions in liquid argon. From the tracks and showers recorded in the detector, we could identify the particles that emerged from an interaction and estimate their energies.</p>
+    <p>I brought both the detector work and the study of neutrino interactions to Indiana University when I joined the faculty in 2023.</p>
    </div>
   </div>
  </section>
@@ -599,7 +660,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
      <p class="overline">Research</p>
      <h2 class="question" id="research-title">Neutrino interactions in argon</h2>
      <p>A muon neutrino can convert a neutron in an argon nucleus into a proton, which may knock out a second proton on its way out of the nucleus. Two protons can also emerge when the neutrino interacts with a neutron and a proton together. By measuring the protons' energies and directions, we can determine how often each process occurs.</p>
-     <p>In MicroBooNE, my group at IU led a <a href="#proton-paper">measurement of the number and momenta of protons</a> that exit a muon neutrino interactions in argon. I initiated this measurement and worked closely with Francisco Martínez López, a postdoctoral researcher in my group, on the analysis.</p>
+     <p>In MicroBooNE, my group led a <a href="#proton-paper">measurement of the number and momenta of protons</a> that exit the argon nucleus after a muon neutrino interaction. I initiated the study and worked closely with Francisco Martínez López, a postdoctoral researcher in my group at Indiana University. Francisco led the data analysis.</p>
      <p>We counted protons above a kinetic energy of about 33 million electronvolts (MeV). An interaction classified as a one-proton event could therefore include a second proton below that threshold.</p>
     </div>
     <figure class="event">
@@ -650,9 +711,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="topic" id="bsm">
      <h3>Physics beyond the Standard Model</h3>
      <div class="copy">
-      <p>One of the rare processes that DUNE will be able to study is <a href="https://arxiv.org/abs/1406.2332">neutrino trident production</a>. In one form of this process, a neutrino scattering from a nucleus produces a muon and an antimuon. A new force acting on muons could change the rate at which this occurs.</p>
-      <p>Neutrinos produce a muon and a charged pion much more frequently. Since the pion can leave a track much like that of a muon, understanding pion production in argon is essential to this measurement. In ND-GAr, the magnetic field would bend the tracks of a muon and an antimuon in opposite directions. Measurements of the energy deposited along each track would help distinguish muons from pions.</p>
-      <p>The large volume and low density of ND-GAr would also be an advantage in <a href="#phase-ii-paper">searches for long-lived particles</a>. A heavy neutral lepton, for example, could be produced in the beam target at Fermilab and decay inside the detector. A large volume provides more space for these decays, while the low density of the gas reduces the number of neutrino interactions that could mimic them.</p>
+      <p>When we search for new physics in a neutrino beam, we need to know how often familiar neutrino interactions can produce a signal like the one we’re looking for.</p>
+      <p>In DUNE, for example, we can look for evidence of a new force acting on muons by measuring the rate of a rare process called <a href="https://arxiv.org/abs/1406.2332">neutrino trident production</a>. In one form of this process, a neutrino scattering from a nucleus produces a muon and an antimuon.</p>
+      <p>Much more often, a neutrino interaction produces a muon and a charged pion. If we mistake the pion for a second muon, the event can look like a trident. To estimate this background, we need to know how often neutrinos produce charged pions in argon and how often we misidentify them. In ND-GAr, the energy deposited along each track will help us distinguish pions from muons.</p>
+      <p>In <a href="#phase-ii-paper">searches for long-lived particles</a>, the low density of the gas helps reduce the background. A heavy neutral lepton produced in the beam target at Fermilab could travel to ND-GAr and decay inside it. The detector’s large volume gives these particles room to decay, while the gas provides relatively few nuclei for neutrinos to interact with.</p>
      </div>
     </div>
     <div class="topic" id="detectors">
@@ -679,71 +741,103 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <div class="wrap">
    <div class="headline">
     <h2 id="paper-heading">Selected publications</h2>
-    <a href="https://inspirehep.net/authors/1224673">All papers on INSPIRE</a>
+    <div class="paper-profiles">
+     <a href="https://inspirehep.net/authors/1224673">All papers on INSPIRE</a>
+     <a href="https://scholar.google.com/citations?user=_QL1Ow4AAAAJ&amp;hl=en">Google Scholar</a>
+    </div>
    </div>
+   <p class="author-names">My publications also appear under the names <span>Tanaz A. Mohayai</span>, <span>Tanaz Angelina Mohayai</span>, <span>T. A. Mohayai</span> and <span>T. Mohayai</span>.</p>
    <ul class="papers">
     <li id="proton-paper">
      <time datetime="2026">2026</time>
      <div class="item">
-      <h3><a href="https://arxiv.org/abs/2609.40237">First double-differential cross-section measurements in proton multiplicity and kinematics for mesonless ν<sub>μ</sub> charged-current interactions on argon using the MicroBooNE detector</a></h3>
+      <h3><a href="https://doi.org/10.1103/6rvj-svt5">First double-differential cross-section measurements in proton multiplicity and kinematics for mesonless ν<sub>μ</sub> charged-current interactions on argon using the MicroBooNE detector</a></h3>
       <p class="finding">In two-proton events, the faster proton tended to emerge at a preferred angle relative to the muon. The slower proton showed little preference.</p>
-      <p>MicroBooNE Collaboration</p>
+      <p class="credits">MicroBooNE Collaboration</p>
+      <p class="venue"><a href="https://doi.org/10.1103/6rvj-svt5">Accepted by <i>Physical Review D</i> on 18 December 2026</a></p>
      </div>
-     <a class="paperlink" href="https://arxiv.org/abs/2609.40237">arXiv:2609.40237</a>
+     <div class="paperlink">
+      <a href="https://arxiv.org/abs/2609.40237">arXiv:2609.40237</a>
+      <a href="https://arxiv.org/pdf/2609.40237" aria-label="Open access full text of MicroBooNE proton measurement">Open access</a>
+     </div>
     </li>
     <li id="statistics-paper">
      <time datetime="2026">2026</time>
      <div class="item">
-      <h3><a href="https://arxiv.org/abs/2609.24796">Goodness-of-fit for multi-distribution neutrino cross-section measurements with shared events</a></h3>
+      <h3><a href="https://doi.org/10.1088/1748-0221/21/11/P11017">Goodness-of-fit for multi-distribution neutrino cross-section measurements with shared events</a></h3>
       <p class="finding">When the same events contribute to several distributions, the number of independent measurements can be smaller than the number of bins. We show how to determine the appropriate number of degrees of freedom for a goodness-of-fit test.</p>
-      <p>F. Martínez López, L. Cooper-Troendle, S. Gardiner, P. Green and T. Mohayai</p>
+      <p class="credits">F. Martínez López, L. Cooper-Troendle, S. Gardiner, P. Green and T. Mohayai</p>
+      <p class="venue"><a href="https://doi.org/10.1088/1748-0221/21/11/P11017">Journal of Instrumentation <strong>21</strong>, P11017</a></p>
      </div>
-     <a class="paperlink" href="https://arxiv.org/abs/2609.24796">arXiv:2609.24796</a>
+     <div class="paperlink">
+      <a href="https://arxiv.org/abs/2609.24796">arXiv:2609.24796</a>
+      <a href="https://iopscience.iop.org/article/10.1088/1748-0221/21/11/P11017/pdf" aria-label="Open access full text of Goodness-of-fit study">Open access</a>
+     </div>
     </li>
     <li id="sterile-paper">
      <time datetime="2025">2025</time>
      <div class="item">
       <h3><a href="https://doi.org/10.1038/s41586-025-09757-7">Search for light sterile neutrinos with two neutrino beams at MicroBooNE</a></h3>
       <p class="finding">Using two neutrino beams at Fermilab, the MicroBooNE collaboration ruled out a single light sterile neutrino as the explanation for the LSND and MiniBooNE excesses at 95% confidence.</p>
-      <p>MicroBooNE Collaboration &nbsp;·&nbsp; Nature 648, 64–69</p>
+      <p class="credits">MicroBooNE Collaboration</p>
+      <p class="venue"><a href="https://doi.org/10.1038/s41586-025-09757-7">Nature <strong>648</strong>, 64–69</a></p>
      </div>
-     <a class="paperlink" href="https://arxiv.org/abs/2512.07159">arXiv:2512.07159</a>
+     <div class="paperlink">
+      <a href="https://arxiv.org/abs/2512.07159">arXiv:2512.07159</a>
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12675295/" aria-label="Open access full text of MicroBooNE sterile neutrino search">Open access</a>
+     </div>
     </li>
-    <li>
+    <li id="electronics-paper">
      <time datetime="2025">2025</time>
      <div class="item">
-      <h3><a href="https://arxiv.org/abs/2507.17425">Readout electronics for low occupancy High-Pressure Gas TPCs</a></h3>
+      <h3><a href="https://doi.org/10.1088/1748-0221/20/12/P12023">Readout electronics for low occupancy High-Pressure Gas TPCs</a></h3>
       <p class="finding">At Fermilab, we tested electronics that read out about 10,000 channels in a prototype gas detector at pressures up to 4.5 bar.</p>
-      <p>N. Khan et al.</p>
+      <p class="credits">N. Khan et al.</p>
+      <p class="venue"><a href="https://doi.org/10.1088/1748-0221/20/12/P12023">Journal of Instrumentation <strong>20</strong>, P12023</a></p>
      </div>
-     <a class="paperlink" href="https://arxiv.org/abs/2507.17425">arXiv:2507.17425</a>
+     <div class="paperlink">
+      <a href="https://arxiv.org/abs/2507.17425">arXiv:2507.17425</a>
+      <a href="https://iopscience.iop.org/article/10.1088/1748-0221/20/12/P12023/pdf" aria-label="Open access full text of Readout electronics for gas TPCs">Open access</a>
+     </div>
     </li>
     <li id="phase-ii-paper">
      <time datetime="2024">2024</time>
      <div class="item">
       <h3><a href="https://doi.org/10.1088/1748-0221/19/12/P12005">DUNE Phase II: scientific opportunities, detector concepts, technological solutions</a></h3>
       <p class="finding">I helped edit this paper as liaison between the ND-GAr working group and the Beyond the Standard Model physics group in DUNE.</p>
-      <p>DUNE Collaboration &nbsp;·&nbsp; Journal of Instrumentation (JINST) 19, P12005</p>
+      <p class="credits">DUNE Collaboration</p>
+      <p class="venue"><a href="https://doi.org/10.1088/1748-0221/19/12/P12005">Journal of Instrumentation <strong>19</strong>, P12005</a></p>
      </div>
-     <a class="paperlink" href="https://arxiv.org/abs/2408.12725">arXiv:2408.12725</a>
+     <div class="paperlink">
+      <a href="https://arxiv.org/abs/2408.12725">arXiv:2408.12725</a>
+      <a href="https://iopscience.iop.org/article/10.1088/1748-0221/19/12/P12005/pdf" aria-label="Open access full text of DUNE Phase II">Open access</a>
+     </div>
     </li>
     <li id="mice-paper">
      <time datetime="2020">2020</time>
      <div class="item">
       <h3><a href="https://www.nature.com/articles/s41586-020-1958-9">Demonstration of cooling by the Muon Ionization Cooling Experiment</a></h3>
       <p class="finding">The MICE collaboration measured an increase in phase-space density at the core of a muon beam passing through either liquid hydrogen or lithium hydride.</p>
-      <p>MICE Collaboration &nbsp;·&nbsp; Nature 578, 53–59</p>
+      <p class="credits">MICE Collaboration</p>
+      <p class="venue"><a href="https://www.nature.com/articles/s41586-020-1958-9">Nature <strong>578</strong>, 53–59</a></p>
      </div>
-     <a class="paperlink" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7039811/">Full text</a>
+     <div class="paperlink">
+      <a href="https://arxiv.org/abs/1907.08562">arXiv:1907.08562</a>
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7039811/" aria-label="Open access full text of MICE cooling demonstration">Open access</a>
+     </div>
     </li>
     <li id="mice-method">
      <time datetime="2017">2017</time>
      <div class="item">
-      <h3><a href="https://arxiv.org/abs/1710.04780">Novel Application of Density Estimation Techniques in Muon Ionization Cooling Experiment</a></h3>
+      <h3><a href="https://www.slac.stanford.edu/econf/C170731/">Novel Application of Density Estimation Techniques in Muon Ionization Cooling Experiment</a></h3>
       <p class="finding">We studied two ways of estimating the local density of the beam from the positions and momenta of individual muons, using kernel density estimation and nearest neighbors.</p>
-      <p>T. A. Mohayai, P. Snopok, D. Neuffer and C. Rogers</p>
+      <p class="credits">T. A. Mohayai, P. Snopok, D. Neuffer and C. Rogers</p>
+      <p class="venue"><a href="https://www.slac.stanford.edu/econf/C170731/">Proceedings of the APS Division of Particles and Fields Meeting (DPF 2017)</a></p>
      </div>
-     <a class="paperlink" href="https://arxiv.org/abs/1710.04780">arXiv:1710.04780</a>
+     <div class="paperlink">
+      <a href="https://arxiv.org/abs/1710.04780">arXiv:1710.04780</a>
+      <a href="https://arxiv.org/pdf/1710.04780" aria-label="Open access full text of Density estimation in MICE">Open access</a>
+     </div>
     </li>
    </ul>
   </div>
@@ -794,7 +888,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <script>
 (() => {
   const nav=document.querySelector('#nav'), menu=document.querySelector('#menu');
-  const links=[...nav.querySelectorAll('a')];
+  const links=[...nav.querySelectorAll('a[href^="#"]')];
   const sections=links.map(a=>document.querySelector(a.hash));
   function showMenu(value){
     menu.setAttribute('aria-expanded',String(value));
